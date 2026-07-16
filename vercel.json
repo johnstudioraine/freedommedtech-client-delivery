@@ -12,5 +12,8 @@
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
       ]
     }
-  ]
+  ],
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "installCommand": ""
 }
